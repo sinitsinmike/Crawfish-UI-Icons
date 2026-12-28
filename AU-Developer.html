@@ -1,0 +1,49 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Crawfish Studio · AU Icons</title>
+<style>
+*{box-sizing:border-box}body{background:#121920;color:#ecf0f3;font:15px/1.45 -apple-system,BlinkMacSystemFont,sans-serif;margin:0}main{max-width:1180px;margin:auto;padding:28px}header,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #394652;padding-bottom:18px}h1{font-size:27px;margin:6px 0}h2{font-size:19px;margin:0}small,p,label{color:#abbaC9}b{color:#6edecb;letter-spacing:1.6px;font-size:12px}button,input,a{font:inherit;border:1px solid #40505e;background:#24313c;color:inherit;padding:9px 13px;border-radius:9px}button,a{cursor:pointer;text-decoration:none}button:hover,button:focus,a:hover,input:focus{border-color:#6edecb}button.action,a{background:#78dfca;color:#122127;font-weight:600}button:disabled{opacity:.42;cursor:default}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(156px,1fr));gap:10px;margin-top:20px}.tile{display:flex;flex-direction:column;align-items:center;gap:6px;padding:17px 5px;background:#1e2832;border-color:#303d48}.tile:hover{background:#293847}.icon{width:78px;height:78px;display:grid;place-items:center;position:relative;margin:0 auto 6px}.icon img{width:100%;height:100%;object-fit:contain}.badge{position:absolute;bottom:-1px;right:-5px;padding:1px 6px;background:#111a23;color:white;border:1px solid #697a88;font-size:12px;font-weight:bold;border-radius:6px}.mono{border-radius:18px;background:linear-gradient(150deg,var(--c),#18202e);font-size:21px;font-weight:750;box-shadow:inset 0 0 0 1px #ffffff38}.tile small{font-size:12px}.tile strong{font-size:14px}form{background:#1d2832;border-radius:15px;padding:24px;max-width:740px;margin:20px auto}form label{display:block;margin-bottom:12px}form input:not([type=checkbox]){width:100%;display:block;margin-top:4px;color:#fff}.row label{flex:1;min-width:110px}.preview{text-align:center;background:#121b24;padding:20px;border-radius:12px;margin:10px 0 18px}#status{color:#f3c280}a[hidden],[hidden]{display:none!important}input[type=checkbox]{accent-color:#70d9bf}a{display:inline-block}p{margin:10px 0 16px}
+</style><main><header><div><b>CRAWFISH STUDIO &nbsp; / &nbsp; AUDIO UNITS</b><h1 id="heading">Иконки инструментов</h1></div><button id="new" class="action">＋ Добавить иконку</button></header>
+<section id="catalog"><p>Локальный макет · Нажмите на инструмент, чтобы проверить новую иконку. Резервные плитки показаны как примеры, даже если AU не установлен.</p><div class="row"><input id="query" type="search" placeholder="Поиск по названию"><span id="count"></span></div><div id="grid"></div></section>
+<form hidden id="form"><div class="row"><h2>Иконка разработчика</h2><button id="back" type="button">В каталог</button></div><p>Для нового AU укажите точные коды из AudioComponents в Info.plist. Регистр и пробелы важны. Тип инструмента — aumu.</p>
+<div class="row"><label>Название инструмента<input id="title" maxlength="64" required></label><label>Производитель · 4 знака<input id="maker" maxlength="4" minlength="4" required></label><label>Подтип · 4 знака<input id="sub" maxlength="4" minlength="4" required></label></div>
+<label>Квадратный PNG · 256, 512 или 1024 px · до 1 МиБ<input type="file" id="file" accept="image/png" required></label><div class="preview"><div class="icon" id="preview"></div><strong id="caption"></strong></div>
+<div id="status" role="status"></div>
+<label><input id="rights" type="checkbox" required> Я вправе разрешить распространение этой иконки в Crawfish Studio и её публичном каталоге.</label>
+<div class="row"><button id="test" type="button">Показать в каталоге</button><button class="action" id="save">Скачать заявку</button></div>
+<p>Заявка содержит PNG и идентификаторы AU в одном JSON. Чтобы отправить её, откройте GitHub, приложите исходный PNG к подготовленному тексту и нажмите Create. Текст и вложение станут публичными. Разработчики Crawfish проверят заявку перед добавлением.</p><a hidden target="_blank" rel="noopener noreferrer" id="issue">Подготовить заявку в GitHub ↗</a></form></main>
+<script>
+const data=[], $=id=>document.getElementById(id);
+let selected=null, png='',rev=0;
+function element(type,txt,cls){const e=document.createElement(type);e.textContent=txt||'';e.className=cls||'';return e}
+function showIcon(box,r){
+ box.replaceChildren();box.className='icon';
+ if(r.src){const img=element('img');img.src=r.src;img.alt=r.name;box.append(img)}
+ else{box.classList.add('mono');box.style.setProperty('--c',r.name.startsWith('KORG')?'#305ba6':r.name.startsWith('Serum')?'#257b6b':'#8c559d');box.textContent=r.name.startsWith('KORG')?r.name.slice(5,9):r.name.startsWith('Serum')?'SR':'K'}
+ const num=r.name.match(/\d+$/);if(num)box.append(element('span',num[0],'badge'));
+}
+function draw(){
+ const list=data.filter(r=>r.name.toLowerCase().includes($('query').value.toLowerCase()));$('grid').replaceChildren();$('count').textContent=list.length+' из '+data.length;
+ for(const r of list){const btn=element('button','','tile'),box=element('div');showIcon(box,r);btn.append(box,element('strong',r.name),element('small',r.kind));btn.onclick=()=>openForm(r);$('grid').append(btn)}
+}
+function closeForm(){$('catalog').hidden=false;$('form').hidden=true;$('new').hidden=false;draw()}
+function openForm(r){rev++;selected=r;png='';$('form').reset();$('catalog').hidden=true;$('new').hidden=true;$('form').hidden=false;$('title').value=r?.name||'';$('maker').value=r?.ids[0]||'';$('sub').value=r?.ids[1]||'';$('status').textContent='';sync();scrollTo(0,0)}
+function sync(){
+ const name=$('title').value.trim(),m=$('maker').value,s=$('sub').value,valid=!!(png&&name&&[m,s].every(x=>/^[ -~]{4}$/.test(x)&&x.trim())&&$('rights').checked);
+ $('caption').textContent=name;showIcon($('preview'),{name,src:png||selected?.src});$('save').disabled=!valid;$('test').disabled=!png||!name;$('issue').hidden=!valid;
+ if(valid)$('issue').href='https://github.com/sinitsinmike/CrawfishStudio_Plugins/issues/new?'+new URLSearchParams({title:'[AU icon] '+name,body:'Instrument: '+name+'\nAU: '+JSON.stringify(['aumu',m,s])+'\nI have permission to provide this icon for distribution with Crawfish Studio and its public catalog.\n\nAttach PNG here before submitting.'})
+}
+$('file').onchange=async()=>{
+ let id=++rev;png='';sync();const f=$('file').files[0];if(!f)return;
+ try{if(f.size>1048576||f.size<24)throw Error();
+ const bytes=new Uint8Array(await f.arrayBuffer()),v=new DataView(bytes.buffer),w=v.getUint32(16);
+ if(bytes.slice(0,8).join()!= '137,80,78,71,13,10,26,10'||v.getUint32(20)!=w||![256,512,1024].includes(w))throw Error();
+ const url='data:image/png;base64,'+btoa(Array.from(bytes,x=>String.fromCharCode(x)).join(''));const pic=new Image();pic.src=url;await pic.decode();if(id!==rev)return;
+ png=url;$('status').textContent='PNG принят · '+w+' × '+w;
+ }catch{if(id===rev)$('status').textContent='Проверьте размер, формат и разрешение PNG.'}sync()
+};
+$('form').oninput=sync;$('form').onsubmit=e=>{e.preventDefault();sync();if($('save').disabled)return;
+ const item={schema:1,type:'aumu',manufacturer:$('maker').value,subtype:$('sub').value,name:$('title').value.trim(),png,distributionPermission:true};
+ const a=element('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(item)],{type:'application/json'}));a.download='Crawfish-AU-icon.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+$('test').onclick=()=>{let r=selected||{};Object.assign(r,{src:png,name:$('title').value.trim(),ids:[$('maker').value,$('sub').value],kind:'Локальный просмотр'});if(!selected)data.unshift(r);$('query').value='';closeForm()};
+$('new').onclick=()=>openForm(null);$('back').onclick=closeForm;$('query').oninput=draw;draw();
+if(!data.length){$('heading').textContent='Заявка на добавление иконки';$('test').hidden=true;$('back').hidden=true;openForm(null)}
+</script></html>
