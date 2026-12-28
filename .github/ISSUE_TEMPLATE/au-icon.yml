@@ -1,0 +1,31 @@
+name: AU icon
+description: Предложить иконку AU для Crawfish Studio
+title: "[AU icon] "
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Название инструмента и разработчик
+    validations:
+      required: true
+  - type: input
+    id: codes
+    attributes:
+      label: Коды AU (type, manufacturer, subtype)
+      placeholder: '["aumu", "Crwf", "CfPu"]'
+    validations:
+      required: true
+  - type: textarea
+    id: image
+    attributes:
+      label: Прикрепите PNG и укажите источник
+      description: Квадратный PNG 256, 512 или 1024 px до 1 МиБ. Вложения публичны.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Распространение
+      options:
+        - label: Я вправе разрешить размещение этого значка в публичном каталоге и его распространение в Crawfish Studio.
+          required: true

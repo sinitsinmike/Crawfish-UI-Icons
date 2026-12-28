@@ -1,0 +1,631 @@
+{
+  "schema": 1,
+  "icons": [
+    {
+      "name": "Analog Lab V",
+      "slug": "analog-lab-v",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "Artu",
+      "subtype": "Alav",
+      "type": "aumu",
+      "path": "icons/AU/analog-lab-v.png",
+      "size": 256,
+      "sha256": "571623a5bb6ee1edd5c1dca967fa6560152f00dab28b7210bbd2319cac46bf32"
+    },
+    {
+      "name": "Crawfish Analog",
+      "slug": "analog",
+      "manufacturer": "Crwf",
+      "subtype": "CfAn",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/analog.png",
+      "size": 256,
+      "sha256": "ca7cb2ec705a334fc64656b91fadea3c2d3962b8d7a3427f1f1c70ba9ac25357"
+    },
+    {
+      "name": "D-50",
+      "slug": "d-50",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "Vds0",
+      "type": "aumu",
+      "path": "icons/AU/d-50.png",
+      "size": 256,
+      "sha256": "e429b6a2f528636ec2dffee58c2b2480dc2fb32a586bf66dac7f085b12c81e4c"
+    },
+    {
+      "name": "DecentSampler",
+      "slug": "decentsampler",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "Dldy",
+      "subtype": "Dsmp",
+      "type": "aumu",
+      "path": "icons/AU/decentsampler.png",
+      "size": 256,
+      "sha256": "3065b873e7654a02d8b0cc8f73df886c089e1adb6402ca959caf8570a74d0e58"
+    },
+    {
+      "name": "FL Studio",
+      "slug": "fl-studio",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "FLAU",
+      "subtype": "BNDL",
+      "type": "aumu",
+      "path": "icons/AU/fl-studio.png",
+      "size": 256,
+      "sha256": "4afc4559f5819a4f3c430bccc9ab18b2a0870171a41d018dd5782d482b570710"
+    },
+    {
+      "name": "Crawfish Granular",
+      "slug": "granular",
+      "manufacturer": "Crwf",
+      "subtype": "CfGr",
+      "kind": "original",
+      "source": "https://github.com/sinitsinmike/CrawfishStudio_Plugins/tree/main/assets",
+      "type": "aumu",
+      "path": "icons/AU/granular.png",
+      "size": 512,
+      "sha256": "6124fc81603ab8e91c618d8c63bdca768e73853f4710ed693dcbd918da5d25ff"
+    },
+    {
+      "name": "JD-800",
+      "slug": "jd-800",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "Px02",
+      "type": "aumu",
+      "path": "icons/AU/jd-800.png",
+      "size": 256,
+      "sha256": "937b74ff3ee82f26d6df9af43c2562acf86c14b42e202201980662fad0b07cf1"
+    },
+    {
+      "name": "JUNO-106",
+      "slug": "juno-106",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "Vas7",
+      "type": "aumu",
+      "path": "icons/AU/juno-106.png",
+      "size": 256,
+      "sha256": "5ed4d3ecb1bc0542ff6983c8ef55814b0511b6f385fc222a854c7d164ac04fc6"
+    },
+    {
+      "name": "JUNO-60",
+      "slug": "juno-60",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "VasE",
+      "type": "aumu",
+      "path": "icons/AU/juno-60.png",
+      "size": 256,
+      "sha256": "cd0684c0f10c3b349711d75b1a6f2445be345992bbaa29e1ff41c52f245ba996"
+    },
+    {
+      "name": "JUPITER-8",
+      "slug": "jupiter-8",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "Vas6",
+      "type": "aumu",
+      "path": "icons/AU/jupiter-8.png",
+      "size": 256,
+      "sha256": "f4d922f85d3a141e0f3c2028d54e64606ed05f1b0660a0343fb4802cb45fa01b"
+    },
+    {
+      "name": "JV-1080",
+      "slug": "jv-1080",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "Vds1",
+      "type": "aumu",
+      "path": "icons/AU/jv-1080.png",
+      "size": 256,
+      "sha256": "4f49bd493ccb0b988550fb3e8f90be51a73da025b9527553546de972d972eac0"
+    },
+    {
+      "name": "JX-3P",
+      "slug": "jx-3p",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "VasB",
+      "type": "aumu",
+      "path": "icons/AU/jx-3p.png",
+      "size": 256,
+      "sha256": "3a2f0f5d0a0a970c58d1118d53ea4c883b0ebd51b9873519d9076421729f1078"
+    },
+    {
+      "name": "Kontakt 4",
+      "slug": "kontakt-4",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/kontakt-4.png",
+      "size": 256,
+      "sha256": "ccb1f5057b195fa6e8fc021a837f6632b214beed04b1e5fee96647ce34e77f78"
+    },
+    {
+      "name": "Kontakt 5",
+      "slug": "kontakt-5",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/kontakt-5.png",
+      "size": 256,
+      "sha256": "e3910d817b429cb7b67fc6009701954cf3430bedf4be6f93342d17ed8b7f3194"
+    },
+    {
+      "name": "Kontakt 6",
+      "slug": "kontakt-6",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "-NI-",
+      "subtype": "Ni$D",
+      "type": "aumu",
+      "path": "icons/AU/kontakt-6.png",
+      "size": 256,
+      "sha256": "57e84ce6cf79b230745fe8a9fc6bc2c6154e5981500c8a96b2ff963f3ebb04fe"
+    },
+    {
+      "name": "Kontakt 7",
+      "slug": "kontakt-7",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "-NI-",
+      "subtype": "NiK7",
+      "type": "aumu",
+      "path": "icons/AU/kontakt-7.png",
+      "size": 256,
+      "sha256": "dfe602dd9d69ac74139634188269e8d33e4c06226415cc057766e098b6864a92"
+    },
+    {
+      "name": "Kontakt 8",
+      "slug": "kontakt-8",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "-NI-",
+      "subtype": "NiK8",
+      "type": "aumu",
+      "path": "icons/AU/kontakt-8.png",
+      "size": 256,
+      "sha256": "43aff9d22a6e4347f06a91f3a03db8a73ec3645ad5ac6d40a621a7668d8131cb"
+    },
+    {
+      "name": "KORG M1",
+      "slug": "korg-m1",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/korg-m1.png",
+      "size": 256,
+      "sha256": "352e6106fb26b52f537931140e2d47c93a8e3f23c196ef42d8eacaf811c9603c"
+    },
+    {
+      "name": "KORG MS-20",
+      "slug": "korg-ms-20",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/korg-ms-20.png",
+      "size": 256,
+      "sha256": "dc83357cafaf0f4ef20314a52ff45d6b6d640fa331f6b60b3fba216edfc6e6d3"
+    },
+    {
+      "name": "KORG TRITON",
+      "slug": "korg-triton",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/korg-triton.png",
+      "size": 256,
+      "sha256": "0297a279fc5ca7fecd5ac18ecbaacb5980411de1adf62460ef6ff95a84fdf2c4"
+    },
+    {
+      "name": "KORG WAVESTATION",
+      "slug": "korg-wavestation",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/korg-wavestation.png",
+      "size": 256,
+      "sha256": "b5863400d65866928e4028f2eb274b02971734c3b8cf87b9bf25f724747faa6d"
+    },
+    {
+      "name": "NotePerformer",
+      "slug": "noteperformer",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "WIVI",
+      "subtype": "WIOA",
+      "type": "aumu",
+      "path": "icons/AU/noteperformer.png",
+      "size": 256,
+      "sha256": "5a98e467fff0355d893a310c8b9e315aa2940342962c49d5117d8eb8570deed6"
+    },
+    {
+      "name": "Crawfish PRA32U",
+      "slug": "pra32u",
+      "manufacturer": "Crwf",
+      "subtype": "CfPu",
+      "kind": "original",
+      "source": "https://github.com/sinitsinmike/CrawfishStudio_Plugins/tree/main/assets",
+      "type": "aumu",
+      "path": "icons/AU/pra32u.png",
+      "size": 512,
+      "sha256": "3f44902274c6143a84df21a832d2e3b2afff581011e2408ee4cc9e42015c49c6"
+    },
+    {
+      "name": "PROMARS",
+      "slug": "promars",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "Vas2",
+      "type": "aumu",
+      "path": "icons/AU/promars.png",
+      "size": 256,
+      "sha256": "ca7ce088c31da97e23927242579a46ce12398c43222999e2eeb4c73caed61398"
+    },
+    {
+      "name": "Serum 2",
+      "slug": "serum-2",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "XFER",
+      "subtype": "Xf2X",
+      "type": "aumu",
+      "path": "icons/AU/serum-2.png",
+      "size": 256,
+      "sha256": "e41a6eee75062cee34224eda50bd4a10365c94304669b2650308e5ce5ef187ac"
+    },
+    {
+      "name": "Serum",
+      "slug": "serum",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/serum.png",
+      "size": 256,
+      "sha256": "89edb7cb42d4c26504f20af1da5c55e84f3066547d25d41db6d47df84e9a39b6"
+    },
+    {
+      "name": "SH-101",
+      "slug": "sh-101",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "Vas0",
+      "type": "aumu",
+      "path": "icons/AU/sh-101.png",
+      "size": 256,
+      "sha256": "f9f557d3efa685a9ca0cbbc3778cd95eabcc206373e4c6a0c8a9a9c6692562fc"
+    },
+    {
+      "name": "Surge XT",
+      "slug": "surge-xt",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "VmbA",
+      "subtype": "SgXT",
+      "type": "aumu",
+      "path": "icons/AU/surge-xt.png",
+      "size": 256,
+      "sha256": "e6f9bf577fd47ef1df7c4465e956c63bb8cee25ea1438ad0af69e93cc64214dc"
+    },
+    {
+      "name": "SYSTEM-100",
+      "slug": "system-100",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "Vas3",
+      "type": "aumu",
+      "path": "icons/AU/system-100.png",
+      "size": 256,
+      "sha256": "8346412c89fa2a68ba833e657470d57304478b1fe7ee366becf8eef9290f8978"
+    },
+    {
+      "name": "TB-303",
+      "slug": "tb-303",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "VasC",
+      "type": "aumu",
+      "path": "icons/AU/tb-303.png",
+      "size": 256,
+      "sha256": "81eb26ce03c104ce77c2d88b904f033e33928b62d382db43859801989faf4a71"
+    },
+    {
+      "name": "TR-808",
+      "slug": "tr-808",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "Vas9",
+      "type": "aumu",
+      "path": "icons/AU/tr-808.png",
+      "size": 256,
+      "sha256": "6811f166b40c345a701502605dd6254eb38e40708d1da30040b7e7ef28924918"
+    },
+    {
+      "name": "TR-909",
+      "slug": "tr-909",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "VasA",
+      "type": "aumu",
+      "path": "icons/AU/tr-909.png",
+      "size": 256,
+      "sha256": "c5a8c0a1e536412c1c23f60a6e63b11b21cbaf66de3fd7986d60555eb386afb2"
+    },
+    {
+      "kind": "vendor",
+      "name": "Apple",
+      "slug": "vendor-apple",
+      "aliases": [
+        "Apple Inc"
+      ],
+      "codes": [
+        "appl"
+      ],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-apple.png",
+      "size": 256,
+      "sha256": "6da99d86a5b5c976c79d17703201ac6d85e2425e59db2b662ac675f8fd5e9888"
+    },
+    {
+      "kind": "vendor",
+      "name": "Arturia",
+      "slug": "vendor-arturia",
+      "aliases": [],
+      "codes": [
+        "Artu"
+      ],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-arturia.png",
+      "size": 256,
+      "sha256": "1844ac41f9856424f2c2365bf6bdad9540deb6aafbd2d89c67072627c6ffe09a"
+    },
+    {
+      "kind": "vendor",
+      "name": "Crawfish",
+      "slug": "vendor-crawfish",
+      "aliases": [
+        "Crawfish Studio"
+      ],
+      "codes": [
+        "Crwf"
+      ],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-crawfish.png",
+      "size": 256,
+      "sha256": "1dcde68d4f6b4c43cc69a754df1181fbe2300a42e654e437845102ca5a91434c"
+    },
+    {
+      "kind": "vendor",
+      "name": "IK Multimedia",
+      "slug": "vendor-ik-multimedia",
+      "aliases": [],
+      "codes": [],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-ik-multimedia.png",
+      "size": 256,
+      "sha256": "a02ac1cd197a89f39320d861eec1be9a88e55df5d43bed9aa79659d8f2b29d31"
+    },
+    {
+      "kind": "vendor",
+      "name": "Korg",
+      "slug": "vendor-korg",
+      "aliases": [
+        "Korg Inc",
+        "Korg Collection"
+      ],
+      "codes": [],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-korg.png",
+      "size": 256,
+      "sha256": "e8d906a24159df2e7853c5b3fb6e1cebee14f5af10706651df8b43953ffe82a3"
+    },
+    {
+      "kind": "vendor",
+      "name": "Native Instruments",
+      "slug": "vendor-native-instruments",
+      "aliases": [
+        "Native Instruments GmbH"
+      ],
+      "codes": [
+        "-NI-"
+      ],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-native-instruments.png",
+      "size": 256,
+      "sha256": "53c0d41317b3a002332b96d1c7ad1a815eb765bcc18d83379e9f1afa3f0a9e7f"
+    },
+    {
+      "kind": "vendor",
+      "name": "Roland",
+      "slug": "vendor-roland",
+      "aliases": [
+        "Roland Cloud",
+        "Roland Corporation"
+      ],
+      "codes": [
+        "RoCl"
+      ],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-roland.png",
+      "size": 256,
+      "sha256": "7b5a0a9f3c2a10a2862121eda43129eed63e2224395ef8fe83445949f0f9d07f"
+    },
+    {
+      "kind": "vendor",
+      "name": "Spectrasonics",
+      "slug": "vendor-spectrasonics",
+      "aliases": [],
+      "codes": [],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-spectrasonics.png",
+      "size": 256,
+      "sha256": "7cee3a89a7fc8ff474da2551bcac455d4857b3b9afb927585d2a9bc0a155335b"
+    },
+    {
+      "kind": "vendor",
+      "name": "Spitfire Audio",
+      "slug": "vendor-spitfire-audio",
+      "aliases": [
+        "Spitfire"
+      ],
+      "codes": [],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-spitfire-audio.png",
+      "size": 256,
+      "sha256": "d2c9ea240892f939afad4efc741888a731fcce08ca2476fa983e741a96daa504"
+    },
+    {
+      "kind": "vendor",
+      "name": "Steinberg",
+      "slug": "vendor-steinberg",
+      "aliases": [
+        "Steinberg Media Technologies"
+      ],
+      "codes": [],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-steinberg.png",
+      "size": 256,
+      "sha256": "784f598824ea84c2ff120573b79aa46410f0e427bb7126d71433795dabc2bb40"
+    },
+    {
+      "kind": "vendor",
+      "name": "U-He",
+      "slug": "vendor-u-he",
+      "aliases": [
+        "u he"
+      ],
+      "codes": [],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-u-he.png",
+      "size": 256,
+      "sha256": "34eecec103b1d1cf9d62d55ffab1af60fa9e30b2e6f6143e7940dc75d8bdb0f3"
+    },
+    {
+      "kind": "vendor",
+      "name": "Universal Audio",
+      "slug": "vendor-universal-audio",
+      "aliases": [
+        "UAD"
+      ],
+      "codes": [],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-universal-audio.png",
+      "size": 256,
+      "sha256": "992cfd5855b7e8b5284279ed02ded851b6e3aa18137eebf7adeefcbc2c50c048"
+    },
+    {
+      "kind": "vendor",
+      "name": "Wallander Instruments",
+      "slug": "vendor-wallander-instruments",
+      "aliases": [
+        "Wallander"
+      ],
+      "codes": [
+        "WIVI"
+      ],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-wallander-instruments.png",
+      "size": 256,
+      "sha256": "174a5450ead4ce9e21d8a59208a8e11c861c50debef6f7c28a2829eab8da445c"
+    },
+    {
+      "kind": "vendor",
+      "name": "Xfer Records",
+      "slug": "vendor-xfer-records",
+      "aliases": [
+        "Xfer"
+      ],
+      "codes": [
+        "XFER"
+      ],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-xfer-records.png",
+      "size": 256,
+      "sha256": "0ba2d5ba01f37d6b02c611c9c5aa526e911ddb7270d3ea1ec53f0a100a98e1b8"
+    },
+    {
+      "kind": "vendor",
+      "name": "Yamaha",
+      "slug": "vendor-yamaha",
+      "aliases": [
+        "Yamaha Corporation"
+      ],
+      "codes": [],
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/vendor-yamaha.png",
+      "size": 256,
+      "sha256": "822281adb588994fc6d7ff650bde9a984e49671c9c6645d05ba6339a6a5c1685"
+    },
+    {
+      "name": "Crawfish Wavetable",
+      "slug": "wavetable",
+      "manufacturer": "Crwf",
+      "subtype": "CfWt",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/wavetable.png",
+      "size": 256,
+      "sha256": "a12cf84d572b58134fb3b29036ffef3303546accfb1fa49b09499bb59a4f74d1"
+    },
+    {
+      "name": "Crawfish WavetableSynth",
+      "slug": "wavetablesynth",
+      "manufacturer": "Crwf",
+      "subtype": "CfPi",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "type": "aumu",
+      "path": "icons/AU/wavetablesynth.png",
+      "size": 256,
+      "sha256": "bbfeeb96bce87bd5e8c386329cd838047c99f6731e0e5d3f6873bbae8602c435"
+    },
+    {
+      "name": "XV-5080",
+      "slug": "xv-5080",
+      "kind": "fallback",
+      "source": "Crawfish · generated badge",
+      "manufacturer": "RoCl",
+      "subtype": "Vds9",
+      "type": "aumu",
+      "path": "icons/AU/xv-5080.png",
+      "size": 256,
+      "sha256": "35d9f32273329f6469dac20107742c1234e0b435299cfa569bf9da721e75a3ce"
+    }
+  ]
+}

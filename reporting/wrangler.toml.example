@@ -1,0 +1,14 @@
+name = "crawfish-au-icons"
+main = "worker.mjs"
+compatibility_date = "2025-01-01"
+workers_dev = true
+[observability]
+enabled = false
+[[d1_databases]]
+binding = "DB"
+database_name = "crawfish-au-icons"
+database_id = "REPLACE_WITH_D1_ID"
+[[ratelimits]]
+name = "LIMIT"
+namespace_id = "101"
+simple = { limit = 10, period = 60 }

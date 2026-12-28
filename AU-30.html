@@ -29,7 +29,7 @@ function openForm(r){rev++;selected=r;png='';$('form').reset();$('catalog').hidd
 function sync(){
  const name=$('title').value.trim(),m=$('maker').value,s=$('sub').value,valid=!!(png&&name&&[m,s].every(x=>/^[ -~]{4}$/.test(x)&&x.trim())&&$('rights').checked);
  $('caption').textContent=name;showIcon($('preview'),{name,src:png||selected?.src});$('save').disabled=!valid;$('test').disabled=!png||!name;$('issue').hidden=!valid;
- if(valid)$('issue').href='https://github.com/sinitsinmike/CrawfishStudio_Plugins/issues/new?'+new URLSearchParams({title:'[AU icon] '+name,body:'Instrument: '+name+'\nAU: '+JSON.stringify(['aumu',m,s])+'\nI have permission to provide this icon for distribution with Crawfish Studio and its public catalog.\n\nAttach PNG here before submitting.'})
+ if(valid)$('issue').href='https://github.com/sinitsinmike/Crawfish-UI-Icons/issues/new?'+new URLSearchParams({title:'[AU icon] '+name,body:'Instrument: '+name+'\nAU: '+JSON.stringify(['aumu',m,s])+'\nI have permission to provide this icon for distribution with Crawfish Studio and its public catalog.\n\nAttach PNG here before submitting.'})
 }
 $('file').onchange=async()=>{
  let id=++rev;png='';sync();const f=$('file').files[0];if(!f)return;

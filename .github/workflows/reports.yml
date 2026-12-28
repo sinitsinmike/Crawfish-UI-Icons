@@ -1,0 +1,20 @@
+name: Missing AU icons
+on:
+  schedule:
+    - cron: '37 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  update:
+    if: vars.AU_COLLECTOR_URL != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node tools/summary.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COLLECTOR: ${{ vars.AU_COLLECTOR_URL }}

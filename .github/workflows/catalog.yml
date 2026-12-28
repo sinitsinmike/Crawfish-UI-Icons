@@ -1,0 +1,26 @@
+name: Build AU catalog
+on:
+  push:
+    branches: [main]
+    paths: ['icons/AU/**', 'sources.json', 'tools/**', 'client/**', 'reporting/**', '.github/workflows/catalog.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: au-index
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node tools/build.mjs && node tools/test.mjs
+      - name: Save updated index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add icons.json index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Update AU icon catalog"
+            git push origin HEAD:main
+          fi

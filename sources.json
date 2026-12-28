@@ -1,0 +1,572 @@
+[
+  {
+    "name": "Kontakt 4",
+    "slug": "kontakt-4",
+    "badge": "K4",
+    "group": "KONTAKT",
+    "hue": 262,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "name": "Kontakt 5",
+    "slug": "kontakt-5",
+    "badge": "K5",
+    "group": "KONTAKT",
+    "hue": 262,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "name": "Kontakt 6",
+    "slug": "kontakt-6",
+    "badge": "K6",
+    "group": "KONTAKT",
+    "hue": 262,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "-NI-",
+    "subtype": "Ni$D"
+  },
+  {
+    "name": "Kontakt 7",
+    "slug": "kontakt-7",
+    "badge": "K7",
+    "group": "KONTAKT",
+    "hue": 262,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "-NI-",
+    "subtype": "NiK7"
+  },
+  {
+    "name": "Kontakt 8",
+    "slug": "kontakt-8",
+    "badge": "K8",
+    "group": "KONTAKT",
+    "hue": 262,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "-NI-",
+    "subtype": "NiK8"
+  },
+  {
+    "name": "KORG M1",
+    "slug": "korg-m1",
+    "badge": "M1",
+    "group": "KORG",
+    "hue": 208,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "name": "KORG TRITON",
+    "slug": "korg-triton",
+    "badge": "TRI",
+    "group": "KORG",
+    "hue": 208,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "name": "KORG WAVESTATION",
+    "slug": "korg-wavestation",
+    "badge": "WAVE",
+    "group": "KORG",
+    "hue": 208,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "name": "KORG MS-20",
+    "slug": "korg-ms-20",
+    "badge": "MS-20",
+    "group": "KORG",
+    "hue": 208,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "name": "Serum",
+    "slug": "serum",
+    "badge": "SR",
+    "group": "SERUM",
+    "hue": 167,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "name": "Serum 2",
+    "slug": "serum-2",
+    "badge": "SR2",
+    "group": "SERUM",
+    "hue": 167,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "XFER",
+    "subtype": "Xf2X"
+  },
+  {
+    "name": "NotePerformer",
+    "slug": "noteperformer",
+    "badge": "NP",
+    "group": "AUDIO UNIT",
+    "hue": 113,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "WIVI",
+    "subtype": "WIOA"
+  },
+  {
+    "name": "Analog Lab V",
+    "slug": "analog-lab-v",
+    "badge": "LAB",
+    "group": "AUDIO UNIT",
+    "hue": 156,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "Artu",
+    "subtype": "Alav"
+  },
+  {
+    "name": "FL Studio",
+    "slug": "fl-studio",
+    "badge": "FL",
+    "group": "AUDIO UNIT",
+    "hue": 199,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "FLAU",
+    "subtype": "BNDL"
+  },
+  {
+    "name": "DecentSampler",
+    "slug": "decentsampler",
+    "badge": "DS",
+    "group": "AUDIO UNIT",
+    "hue": 242,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "Dldy",
+    "subtype": "Dsmp"
+  },
+  {
+    "name": "Surge XT",
+    "slug": "surge-xt",
+    "badge": "XT",
+    "group": "AUDIO UNIT",
+    "hue": 285,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "VmbA",
+    "subtype": "SgXT"
+  },
+  {
+    "name": "JUNO-60",
+    "slug": "juno-60",
+    "badge": "60",
+    "group": "ROLAND",
+    "hue": 193,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "VasE"
+  },
+  {
+    "name": "JUNO-106",
+    "slug": "juno-106",
+    "badge": "106",
+    "group": "ROLAND",
+    "hue": 193,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "Vas7"
+  },
+  {
+    "name": "JUPITER-8",
+    "slug": "jupiter-8",
+    "badge": "JP-8",
+    "group": "ROLAND",
+    "hue": 193,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "Vas6"
+  },
+  {
+    "name": "SH-101",
+    "slug": "sh-101",
+    "badge": "101",
+    "group": "ROLAND",
+    "hue": 193,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "Vas0"
+  },
+  {
+    "name": "TR-808",
+    "slug": "tr-808",
+    "badge": "808",
+    "group": "ROLAND",
+    "hue": 24,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "Vas9"
+  },
+  {
+    "name": "TR-909",
+    "slug": "tr-909",
+    "badge": "909",
+    "group": "ROLAND",
+    "hue": 24,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "VasA"
+  },
+  {
+    "name": "TB-303",
+    "slug": "tb-303",
+    "badge": "303",
+    "group": "ROLAND",
+    "hue": 24,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "VasC"
+  },
+  {
+    "name": "D-50",
+    "slug": "d-50",
+    "badge": "D-50",
+    "group": "ROLAND",
+    "hue": 193,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "Vds0"
+  },
+  {
+    "name": "JD-800",
+    "slug": "jd-800",
+    "badge": "800",
+    "group": "ROLAND",
+    "hue": 193,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "Px02"
+  },
+  {
+    "name": "JV-1080",
+    "slug": "jv-1080",
+    "badge": "1080",
+    "group": "ROLAND",
+    "hue": 193,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "Vds1"
+  },
+  {
+    "name": "XV-5080",
+    "slug": "xv-5080",
+    "badge": "5080",
+    "group": "ROLAND",
+    "hue": 193,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "Vds9"
+  },
+  {
+    "name": "SYSTEM-100",
+    "slug": "system-100",
+    "badge": "100",
+    "group": "ROLAND",
+    "hue": 193,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "Vas3"
+  },
+  {
+    "name": "PROMARS",
+    "slug": "promars",
+    "badge": "PM",
+    "group": "ROLAND",
+    "hue": 193,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "Vas2"
+  },
+  {
+    "name": "JX-3P",
+    "slug": "jx-3p",
+    "badge": "3P",
+    "group": "ROLAND",
+    "hue": 193,
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "manufacturer": "RoCl",
+    "subtype": "VasB"
+  },
+  {
+    "name": "Crawfish Granular",
+    "slug": "granular",
+    "manufacturer": "Crwf",
+    "subtype": "CfGr",
+    "kind": "original",
+    "source": "https://github.com/sinitsinmike/CrawfishStudio_Plugins/tree/main/assets"
+  },
+  {
+    "name": "Crawfish PRA32U",
+    "slug": "pra32u",
+    "manufacturer": "Crwf",
+    "subtype": "CfPu",
+    "kind": "original",
+    "source": "https://github.com/sinitsinmike/CrawfishStudio_Plugins/tree/main/assets"
+  },
+  {
+    "name": "Crawfish Analog",
+    "slug": "analog",
+    "manufacturer": "Crwf",
+    "subtype": "CfAn",
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "badge": "AN",
+    "group": "CRAWFISH",
+    "hue": 165
+  },
+  {
+    "name": "Crawfish Wavetable",
+    "slug": "wavetable",
+    "manufacturer": "Crwf",
+    "subtype": "CfWt",
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "badge": "WT",
+    "group": "CRAWFISH",
+    "hue": 165
+  },
+  {
+    "name": "Crawfish WavetableSynth",
+    "slug": "wavetablesynth",
+    "manufacturer": "Crwf",
+    "subtype": "CfPi",
+    "kind": "fallback",
+    "source": "Crawfish · generated badge",
+    "badge": "WTS",
+    "group": "CRAWFISH",
+    "hue": 165
+  },
+  {
+    "kind": "vendor",
+    "name": "Korg",
+    "slug": "vendor-korg",
+    "badge": "KORG",
+    "hue": 208,
+    "group": "KORG",
+    "aliases": [
+      "Korg Inc",
+      "Korg Collection"
+    ],
+    "codes": [],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Roland",
+    "slug": "vendor-roland",
+    "badge": "RO",
+    "hue": 19,
+    "group": "ROLAND",
+    "aliases": [
+      "Roland Cloud",
+      "Roland Corporation"
+    ],
+    "codes": [
+      "RoCl"
+    ],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Yamaha",
+    "slug": "vendor-yamaha",
+    "badge": "YAMA",
+    "hue": 255,
+    "group": "YAMAHA",
+    "aliases": [
+      "Yamaha Corporation"
+    ],
+    "codes": [],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Native Instruments",
+    "slug": "vendor-native-instruments",
+    "badge": "NI",
+    "hue": 269,
+    "group": "NATIVE INSTRUMENTS",
+    "aliases": [
+      "Native Instruments GmbH"
+    ],
+    "codes": [
+      "-NI-"
+    ],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Arturia",
+    "slug": "vendor-arturia",
+    "badge": "ART",
+    "hue": 184,
+    "group": "ARTURIA",
+    "aliases": [],
+    "codes": [
+      "Artu"
+    ],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Xfer Records",
+    "slug": "vendor-xfer-records",
+    "badge": "XFER",
+    "hue": 163,
+    "group": "XFER RECORDS",
+    "aliases": [
+      "Xfer"
+    ],
+    "codes": [
+      "XFER"
+    ],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Wallander Instruments",
+    "slug": "vendor-wallander-instruments",
+    "badge": "WI",
+    "hue": 30,
+    "group": "WALLANDER INSTRUMENTS",
+    "aliases": [
+      "Wallander"
+    ],
+    "codes": [
+      "WIVI"
+    ],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Spectrasonics",
+    "slug": "vendor-spectrasonics",
+    "badge": "SP",
+    "hue": 320,
+    "group": "SPECTRASONICS",
+    "aliases": [],
+    "codes": [],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Spitfire Audio",
+    "slug": "vendor-spitfire-audio",
+    "badge": "SA",
+    "hue": 142,
+    "group": "SPITFIRE AUDIO",
+    "aliases": [
+      "Spitfire"
+    ],
+    "codes": [],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Steinberg",
+    "slug": "vendor-steinberg",
+    "badge": "ST",
+    "hue": 356,
+    "group": "STEINBERG",
+    "aliases": [
+      "Steinberg Media Technologies"
+    ],
+    "codes": [],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "U-He",
+    "slug": "vendor-u-he",
+    "badge": "U-HE",
+    "hue": 48,
+    "group": "U-HE",
+    "aliases": [
+      "u he"
+    ],
+    "codes": [],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "IK Multimedia",
+    "slug": "vendor-ik-multimedia",
+    "badge": "IK",
+    "hue": 14,
+    "group": "IK MULTIMEDIA",
+    "aliases": [],
+    "codes": [],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Universal Audio",
+    "slug": "vendor-universal-audio",
+    "badge": "UA",
+    "hue": 202,
+    "group": "UNIVERSAL AUDIO",
+    "aliases": [
+      "UAD"
+    ],
+    "codes": [],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Apple",
+    "slug": "vendor-apple",
+    "badge": "AU",
+    "hue": 216,
+    "group": "APPLE",
+    "aliases": [
+      "Apple Inc"
+    ],
+    "codes": [
+      "appl"
+    ],
+    "source": "Crawfish · generated badge"
+  },
+  {
+    "kind": "vendor",
+    "name": "Crawfish",
+    "slug": "vendor-crawfish",
+    "badge": "CF",
+    "hue": 166,
+    "group": "CRAWFISH",
+    "aliases": [
+      "Crawfish Studio"
+    ],
+    "codes": [
+      "Crwf"
+    ],
+    "source": "Crawfish · generated badge"
+  }
+]
